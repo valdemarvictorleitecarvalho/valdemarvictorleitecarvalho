@@ -1,9 +1,9 @@
 <a href="https://valdemarcarvalho.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Valdemar Carvalho, software engineer"></picture></a>
 
 <p align="center">
-  <a href="https://valdemarcarvalho.vercel.app"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/valdemar-victor-carvalho">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:valdemarvictorleite@gmail.com">Email</a>
+  <a href="https://valdemarcarvalho.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-c4122f?style=for-the-badge&logo=vercel&logoColor=white"><img src="https://img.shields.io/badge/Portfolio-c4122f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/valdemar-victor-carvalho"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-334252?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMTEwLTQuMTMgMi4wNiAyLjA2IDAgMDEwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMi44IDI0IDEuNzcgMjRoMjAuNDVjLjk4IDAgMS43OC0uNzggMS43OC0xLjczVjEuNzNDMjQgLjc3IDIzLjIgMCAyMi4yMiAweiIvPjwvc3ZnPg%3D%3D&logoColor=white"><img src="https://img.shields.io/badge/LinkedIn-121a26?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMTEwLTQuMTMgMi4wNiAyLjA2IDAgMDEwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMi44IDI0IDEuNzcgMjRoMjAuNDVjLjk4IDAgMS43OC0uNzggMS43OC0xLjczVjEuNzNDMjQgLjc3IDIzLjIgMCAyMi4yMiAweiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn"></picture></a>
+  <a href="mailto:valdemarvictorleite@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-334252?style=for-the-badge&logo=gmail&logoColor=white"><img src="https://img.shields.io/badge/Email-121a26?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></picture></a>
 </p>
 
 **Software engineer.** Tech lead and full-stack engineer at VTEX Lab, the research partnership between VTEX and UFCG, where I led a team of 4 engineers building the backend of an AI code review platform. Computer Science student at UFCG.
@@ -29,11 +29,20 @@ Open to remote roles (UTC-3).
 
 ## Stack
 
-| | |
-| --- | --- |
-| **Frontend** | TypeScript · React · Vite |
-| **Backend** | Node.js · NestJS · GraphQL · Java · Spring Boot · Python |
-| **Data** | PostgreSQL · MongoDB |
-| **Cloud & delivery** | AWS · Google Cloud · Pulumi · Docker · GitHub Actions |
+<p align="center">
+  <strong>Frontend &amp; Design</strong><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,html,css,vite,figma&theme=dark"><img src="https://skillicons.dev/icons?i=ts,js,react,html,css,vite,figma&theme=light" alt="TypeScript, JavaScript, React, HTML, CSS, Vite, Figma"></picture>
+</p>
+
+<p align="center">
+  <strong>Backend &amp; Databases</strong><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,graphql,java,spring,python,postgres,mongodb&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,graphql,java,spring,python,postgres,mongodb&theme=light" alt="Node.js, NestJS, GraphQL, Java, Spring Boot, Python, PostgreSQL, MongoDB"></picture>
+</p>
+
+<p align="center">
+  <strong>Tools, Cloud &amp; DevOps</strong><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,linux,docker,githubactions,gcp,aws,jest&theme=dark"><img src="https://skillicons.dev/icons?i=git,linux,docker,githubactions,gcp,aws,jest&theme=light" alt="Git, Linux, Docker, GitHub Actions, Google Cloud, AWS, Jest"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pulumi-dark.svg"><img src="assets/pulumi-light.svg" alt="Pulumi" height="48"></picture>
+</p>
 
 <sub>Off the keyboard: spoken languages (the goal is to become a polyglot), anime and manga, movies, games and soccer.</sub>
