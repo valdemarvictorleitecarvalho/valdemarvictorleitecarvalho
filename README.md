@@ -1,63 +1,39 @@
-<div align="center">
-  <h1>Hi there, I'm Valdemar Carvalho! 👋</h1>
-  <p><strong>Full-Stack Software Engineer @VTEX Lab | CS Undergraduate @UFCG</strong></p>
-  
-  <p>
-    <a href="https://www.linkedin.com/in/valdemar-carvalho-815408334/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-    <a href="mailto:valdemarvictorleite@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-    <a href="https://discord.com/users/valdemarvictor" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-    <a href="https://www.instagram.com/valdemarvictorcarvalho/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  </p>
-</div>
+<a href="https://valdemarcarvalho.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Valdemar Carvalho, software engineer"></picture></a>
 
----
+<p align="center">
+  <a href="https://valdemarcarvalho.vercel.app"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/valdemar-victor-carvalho">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:valdemarvictorleite@gmail.com">Email</a>
+</p>
 
-### 👨‍💻 About Me
+**Software engineer.** Tech lead and full-stack engineer at VTEX Lab, the research partnership between VTEX and UFCG, where I led a team of 4 engineers building the backend of an AI code review platform. Computer Science student at UFCG.
 
-A Computer Science undergraduate at the Federal University of Campina Grande (UFCG) putting effort into being the best version of myself and impacting the world around me. I am a strong advocate for 📜 Open Source, ☁️ Cloud Computing, 🚀 DevOps, and 🤖 AI integrations.
+Open to remote roles (UTC-3).
 
-- 💼 Currently working as a **Full-Stack Software Engineer at VTEX Lab**, building scalable web interfaces and APIs.
-- 🏆 Leadered the **TiaBete App** project, selected for the Claro/USP Campus Mobile innovation program.
-- 🌱 Continuously learning and building robust systems with **React, TypeScript, NestJS, and Spring Boot**.
-- 💬 Ask me about: **Software Architecture, Web Development, Anime/Mangas, Movies 🎥, Games 🎮, and Soccer ⚽**.
-- ⚡ Fun fact: I try to learn as many spoken languages as I can. My goal is to become a polyglot!
+## Selected work
 
----
+<p align="center">
+  <a href="https://valdemarcarvalho.vercel.app/work/vsentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vsentinel-dark.svg"><img src="assets/vsentinel-light.svg" width="49%" alt="VSentinel: AI code review platform. I led 4 engineers on the backend: NestJS, hexagonal, 98% coverage."></picture></a>
+  <a href="https://valdemarcarvalho.vercel.app/work/data-portal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/data-portal-dark.svg"><img src="assets/data-portal-light.svg" width="49%" alt="Data Portal: Data discovery and governance at VTEX, for 1,109 users across 250 groups."></picture></a>
+  <a href="https://valdemarcarvalho.vercel.app/work/ockhamlink"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ockhamlink-dark.svg"><img src="assets/ockhamlink-light.svg" width="49%" alt="OckhamLink: URL shortener on two clouds, AWS and GCP, with keyless deploys through GitHub Actions."></picture></a>
+  <a href="https://valdemarcarvalho.vercel.app/work/tiabete"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiabete-dark.svg"><img src="assets/tiabete-light.svg" width="49%" alt="TiaBete: Diabetes app, semi-finalist among 447 projects in Campus Mobile. I led the team."></picture></a>
+</p>
 
-### 🛠️ Tech Stack
+<sub>Screens use sample data. On the left of the red line, the app; on the right, its drawing.</sub>
 
-<div align="center">
-  <strong>Frontend & Design</strong><br>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,react,html,css,vite,figma" alt="Frontend Skills" /></a>
-  <br>
-  
-  <strong>Backend & Databases</strong><br>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nestjs,graphql,java,spring,python,postgres,mongodb" alt="Backend Skills" /></a>
-  <br>
-  
-  <strong>Tools, Cloud & DevOps</strong><br>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,linux,docker,gcp,aws,jest" alt="DevOps and Tools" /></a>
-</div>
+## How I work
 
----
+- **I test the risky ideas before building them**, with a hypothesis, an experiment and a criterion to decide.
+- **I record the decision and what was left out.** 9 RFCs on system design, data modeling, API contracts and cloud costs.
+- **I work with agents and I also code by hand.** Spec and plan first, then the failing test, and only then the code.
 
-### 📊 GitHub Stats
+## Stack
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/valdemarvictorleitecarvalho/valdemarvictorleitecarvalho/main/github-metrics.svg" alt="Valdemar's GitHub Metrics" width="500">
-</div>
+| | |
+| --- | --- |
+| **Frontend** | TypeScript · React · Vite |
+| **Backend** | Node.js · NestJS · GraphQL · Java · Spring Boot · Python |
+| **Data** | PostgreSQL · MongoDB |
+| **Cloud & delivery** | AWS · Google Cloud · Pulumi · Docker · GitHub Actions |
 
----
-
-<div align="center">
-  <i>"We are what we repeatedly do. Excellence, then, is not an act, but a habit."</i><br>
-  <i>"The beginning is the most important part of the work."</i>
-</div>
-
----
-
- <div align="center">
-  <a href="https://github.com/valdemarvictorleitecarvalho">
-    <img align="center" src="https://media.tenor.com/BrNtIejIcXUAAAAC/pixel-art.gif" width="600">
-  </a>
-</div>
+<sub>Off the keyboard: spoken languages (the goal is to become a polyglot), anime and manga, movies, games and soccer.</sub>
