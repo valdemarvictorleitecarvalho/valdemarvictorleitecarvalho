@@ -44,5 +44,3 @@ Open to remote roles (UTC-3).
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,linux,docker,githubactions,gcp,aws,jest&theme=dark"><img src="https://skillicons.dev/icons?i=git,linux,docker,githubactions,gcp,aws,jest&theme=light" alt="Git, Linux, Docker, GitHub Actions, Google Cloud, AWS, Jest"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pulumi-dark.svg"><img src="assets/pulumi-light.svg" alt="Pulumi" height="48"></picture>
 </p>
-
-<sub>Off the keyboard: spoken languages (the goal is to become a polyglot), anime and manga, movies, games and soccer.</sub>
